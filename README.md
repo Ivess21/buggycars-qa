@@ -35,6 +35,23 @@ Proyecto de pruebas manuales sobre [Buggy Cars Rating](https://buggy.justtestit.
 
 > Los reportes están en formato `.odt`. Se pueden descargar y abrir con LibreOffice.
 
+## Seguimiento en Jira
+
+Registro de los 4 defectos documentados en un tablero Kanban de Jira. Figuran en `To Do`: es un proyecto de práctica, sin un equipo de desarrollo que los corrija.
+
+| Reporte | Ticket de Jira |
+|---|---|
+| BG-001 | KAN-1 |
+| BG-002 | KAN-2 |
+| BG-003 | KAN-3 |
+| BG-004 | KAN-4 |
+
+![Tablero de Jira con los 4 bugs en To Do](evidencias/JIRA-tablero.png)
+
+### Ejemplo de ticket: BG-003
+
+![Detalle del ticket KAN-3 en Jira](evidencias/JIRA-BG-003.png)
+
 ## Lighthouse
 
 | Performance | Accessibility | Best Practices | SEO |
@@ -47,6 +64,7 @@ Proyecto de pruebas manuales sobre [Buggy Cars Rating](https://buggy.justtestit.
 
 ## Herramientas
 
+- Jira: registro de defectos en un tablero Kanban.
 - LibreOffice: casos de prueba y reportes de bugs.
 - Flameshot: capturas de evidencia.
 - Lighthouse: auditoría web.
